@@ -1,4 +1,7 @@
 
+**<span style="color:#56adda">0.0.5</span>**
+- Fix crash on subtitle streams that ffprobe reports without a codec name (e.g. WebVTT in MKV)
+
 **<span style="color:#56adda">0.0.4</span>**
 - Update FFmpeg helper
 - Add platform declaration

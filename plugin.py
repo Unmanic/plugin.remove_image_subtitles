@@ -50,7 +50,8 @@ class PluginStreamMapper(StreamMapper):
             'hdmv_pgs_subtitle',
             'xsub',
         ]
-        if stream_info.get('codec_name').lower() in image_subtitle_codecs:
+        codec_name = stream_info.get('codec_name')
+        if codec_name and codec_name.lower() in image_subtitle_codecs:
             return True
         return False
 
